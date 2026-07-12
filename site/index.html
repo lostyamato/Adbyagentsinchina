@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="夜巴塞 — SexoMercadoBCN 公开帖中文摘要站" />
+  <title>夜巴塞 · 论坛中文速览</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="age-gate" class="age-gate" role="dialog" aria-modal="true" aria-labelledby="age-title">
+    <div class="age-panel">
+      <p class="age-kicker">YE · BCN</p>
+      <h1 id="age-title">夜巴塞</h1>
+      <p>本站汇总成人论坛公开帖的中文摘要。继续即表示你已年满 18 岁，并理解内容可能包含成人话题。</p>
+      <div class="age-actions">
+        <button type="button" id="age-enter" class="btn btn-primary">我已满 18 岁</button>
+        <a class="btn btn-ghost" href="https://www.google.com">离开</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="app" class="app is-locked" hidden>
+    <header class="site-header">
+      <a class="brand-mark" href="#top">夜巴塞</a>
+      <nav class="nav">
+        <a href="#digest">摘要</a>
+        <a href="#method">方法</a>
+        <a href="#source">来源</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-label="首页">
+        <div class="hero-atmosphere" aria-hidden="true"></div>
+        <div class="hero-grid" aria-hidden="true"></div>
+        <div class="hero-copy">
+          <p class="brand-hero">夜巴塞</p>
+          <h2 class="hero-line">把巴塞罗那成人论坛，收成一页中文速览。</h2>
+          <p class="hero-sub">从 SexoMercadoBCN 公开帖抽取标题与要点，编辑摘要并翻译，去掉联系方式。</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#digest">阅读摘要</a>
+            <a class="btn btn-ghost" href="#method">看整理方法</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="digest" class="section digest">
+        <div class="section-head">
+          <h2>本批摘要</h2>
+          <p>共 <span id="count">0</span> 条 · 抓取日期 <span id="fetched-at">—</span></p>
+        </div>
+        <div class="filters" id="filters" role="tablist" aria-label="分类筛选"></div>
+        <div class="thread-list" id="thread-list"></div>
+      </section>
+
+      <section id="method" class="section method">
+        <div class="section-head">
+          <h2>整理方法</h2>
+          <p>只做公开信息的浓缩，不做联系撮合。</p>
+        </div>
+        <ol class="method-steps">
+          <li>
+            <strong>抓取板块索引</strong>
+            <span>读取博客、体验、按摩、社区等公开分栏的主题列表。</span>
+          </li>
+          <li>
+            <strong>抽样阅读正文</strong>
+            <span>打开代表性帖子，提取主帖与首批回复要点。</span>
+          </li>
+          <li>
+            <strong>摘要并翻译</strong>
+            <span>写成中文短摘要，隐去电话与私聊信息，附原帖链接。</span>
+          </li>
+        </ol>
+      </section>
+
+      <section id="source" class="section source">
+        <div class="section-head">
+          <h2>来源与声明</h2>
+          <p id="disclaimer"></p>
+        </div>
+        <p class="source-link">
+          原始论坛：
+          <a id="source-url" href="https://www.sexomercadobcn.com" rel="noopener noreferrer" target="_blank">sexomercadobcn.com</a>
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>夜巴塞 YE·BCN · 编辑摘要站 · 非官方镜像</p>
+    </footer>
+  </div>
+
+  <script src="./app.js" type="module"></script>
+</body>
+</html>
