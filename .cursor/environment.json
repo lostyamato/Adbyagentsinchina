@@ -1,0 +1,17 @@
+{
+  "name": "夜巴塞 YE·BCN digest site",
+  "install": "python3 --version",
+  "terminals": [
+    {
+      "name": "web",
+      "command": "python3 -m http.server 8080 --directory /workspace",
+      "description": "Serves the static digest site. Open http://localhost:8080/site/ (age gate requires confirming 18+)."
+    }
+  ],
+  "ports": [
+    {
+      "name": "web server",
+      "port": 8080
+    }
+  ]
+}
